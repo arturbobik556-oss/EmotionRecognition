@@ -1,0 +1,3 @@
+CREMA-D: https://github.com/CheyneyComputerScience/CREMA-D
+Дзеркало: https://gitlab.com/cs-cooper-lab/crema-d-mirror
+RAVDESS: https://zenodo.org/records/1188976
